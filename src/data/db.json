@@ -1,0 +1,108 @@
+{
+  "freelancers": [
+    {
+      "id": 1,
+      "name": "Ayxan Mustafayev",
+      "avatar": "https://i.pravatar.cc/150?img=1",
+      "category": "Frontend",
+      "skills": ["React", "CSS", "JavaScript"],
+      "hourlyRate": 15,
+      "rating": 4.8,
+      "reviewCount": 24,
+      "location": "Bakı, Azərbaycan",
+      "bio": "3 illik təcrübəli Frontend developer. React və modern CSS ilə müştəri dostu interfeyslər qururum.",
+      "available": true
+    },
+    {
+      "id": 2,
+      "name": "Murad Qazimaqomedov",
+      "avatar": "https://i.pravatar.cc/150?img=2",
+      "category": "Backend",
+      "skills": ["Node.js", "Express", "PostgreSQL"],
+      "hourlyRate": 25,
+      "rating": 4.5,
+      "reviewCount": 18,
+      "location": "Gəncə, Azərbaycan",
+      "bio": "Backend developer kimi REST API və mikroservis arxitekturası üzərində işləyirəm.",
+      "available": true
+    },
+    {
+      "id": 3,
+      "name": "Leyla Həsənova",
+      "avatar": "https://i.pravatar.cc/150?img=5",
+      "category": "Dizayn",
+      "skills": ["Figma", "UI/UX", "Illustrator"],
+      "hourlyRate": 20,
+      "rating": 4.9,
+      "reviewCount": 41,
+      "location": "Bakı, Azərbaycan",
+      "bio": "UI/UX dizayner. İstifadəçi mərkəzli dizayn anlayışı ilə məhsulları daha istifadəçi dostu edirəm.",
+      "available": false
+    },
+    {
+      "id": 4,
+      "name": "Tural Əliyev",
+      "avatar": "https://i.pravatar.cc/150?img=3",
+      "category": "Mobile",
+      "skills": ["React Native", "Expo", "Firebase"],
+      "hourlyRate": 30,
+      "rating": 4.7,
+      "reviewCount": 12,
+      "location": "Sumqayıt, Azərbaycan",
+      "bio": "iOS və Android üçün cross-platform mobil tətbiqlər hazırlayıram.",
+      "available": true
+    },
+    {
+      "id": 5,
+      "name": "Nigar Babayeva",
+      "avatar": "https://i.pravatar.cc/150?img=9",
+      "category": "Marketing",
+      "skills": ["SEO", "Google Ads", "Content"],
+      "hourlyRate": 18,
+      "rating": 4.6,
+      "reviewCount": 33,
+      "location": "Bakı, Azərbaycan",
+      "bio": "Rəqəmsal marketinq üzrə mütəxəssis. SEO, PPC və content strategiyası sahəsində 4 illik təcrübəm var.",
+      "available": true
+    },
+    {
+      "id": 6,
+      "name": "Rauf Nəcəfov",
+      "avatar": "https://i.pravatar.cc/150?img=4",
+      "category": "Backend",
+      "skills": ["Python", "Django", "Redis"],
+      "hourlyRate": 28,
+      "rating": 4.4,
+      "reviewCount": 9,
+      "location": "Bakı, Azərbaycan",
+      "bio": "Python/Django ilə scalable backend həlləri qururum. API inteqrasiyası və performance optimallaşdırması üzrə ixtisaslaşmışam.",
+      "available": false
+    },
+    {
+      "id": 7,
+      "name": "Səbinə Quliyeva",
+      "avatar": "https://i.pravatar.cc/150?img=10",
+      "category": "Frontend",
+      "skills": ["Vue.js", "TypeScript", "Tailwind"],
+      "hourlyRate": 22,
+      "rating": 4.7,
+      "reviewCount": 27,
+      "location": "Lənkəran, Azərbaycan",
+      "bio": "Vue.js ekosistemi üzrə ixtisaslaşmış Frontend developer. TypeScript ilə tip-safe layihələr hazırlayıram.",
+      "available": true
+    },
+    {
+      "id": 8,
+      "name": "Kamran Hüseynov",
+      "avatar": "https://i.pravatar.cc/150?img=6",
+      "category": "Dizayn",
+      "skills": ["Figma", "Branding", "Motion"],
+      "hourlyRate": 35,
+      "rating": 5.0,
+      "reviewCount": 55,
+      "location": "Bakı, Azərbaycan",
+      "bio": "Brand identity və motion design üzrə yaradıcı dizayner. Hər layihəyə özünəməxsus vizual dil gətirirəm.",
+      "available": true
+    }
+  ]
+}
