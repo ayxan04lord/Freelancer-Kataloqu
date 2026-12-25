@@ -1,4 +1,4 @@
-# my_app
+# Freelancer-Kataloqu
 
 React + Vite ilə qurulmuş sadə profil kartı tətbiqi.
 
